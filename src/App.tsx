@@ -19,8 +19,14 @@ function HomePage() {
       id="top"
       className="flex min-h-svh flex-col overflow-x-clip bg-light-surface font-body text-light-on-surface antialiased"
     >
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-accent-lime focus:px-4 focus:py-2 focus:font-label focus:text-label-md focus:text-dark-charcoal"
+      >
+        Skip to main content
+      </a>
       <Header />
-      <main className="flex-1">
+      <main id="main" className="flex-1" tabIndex={-1}>
         <Hero />
         <AppShowcase />
         <RideServices />

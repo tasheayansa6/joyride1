@@ -171,6 +171,10 @@ export function Hero() {
               <img
                 src={images.hero}
                 alt="Professional Ethiopian driver welcoming a passenger into a modern sedan on a sunlit Addis Ababa street"
+                width={1600}
+                height={1200}
+                fetchPriority="high"
+                decoding="async"
                 className="aspect-[4/3] h-auto w-full object-cover sm:aspect-auto sm:h-96 lg:h-[520px]"
               />
             </div>

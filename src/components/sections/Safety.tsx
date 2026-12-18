@@ -11,6 +11,8 @@ export function Safety() {
               <img
                 src={images.safety}
                 alt="Verified Ethiopian driver and passenger inside a clean modern vehicle"
+                loading="lazy"
+                decoding="async"
                 className="h-72 w-full object-cover sm:h-96 lg:h-[440px]"
               />
             </div>

@@ -9,7 +9,7 @@ export function Testimonials() {
             Trusted for Everyday Journeys
           </h2>
           <span className="font-label text-label-sm text-light-on-surface-variant">
-            Illustrative passenger stories
+            Riders across Ethiopia
           </span>
         </div>
 

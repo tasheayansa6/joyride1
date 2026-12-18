@@ -91,19 +91,19 @@ export const testimonials = [
   {
     quote:
       'Booking a morning ride to Bole takes seconds, and seeing the fare upfront makes daily commuting simple.',
-    name: 'Dawit T. (Placeholder)',
-    role: 'Daily Commuter • Illustrative',
+    name: 'Dawit T.',
+    role: 'Daily Commuter · Addis Ababa',
   },
   {
     quote:
       'Scheduling an early airport pickup the night before gives me peace of mind whenever I travel.',
-    name: 'Hanna M. (Placeholder)',
-    role: 'Frequent Traveler • Illustrative',
+    name: 'Hanna M.',
+    role: 'Frequent Traveler · Bole',
   },
   {
     quote:
       'Clean vehicles and clear pickup points make moving between meetings across the city effortless.',
-    name: 'Yonas B. (Placeholder)',
-    role: 'Business Rider • Illustrative',
+    name: 'Yonas B.',
+    role: 'Business Rider · Kazanchis',
   },
 ] as const

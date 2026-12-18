@@ -37,6 +37,8 @@ export function Drive() {
               <img
                 src={images.drive}
                 alt="Smiling Ethiopian driver standing beside his modern sedan"
+                loading="lazy"
+                decoding="async"
                 className="h-72 w-full object-cover sm:h-96"
               />
             </div>

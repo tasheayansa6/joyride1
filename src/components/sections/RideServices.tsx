@@ -24,6 +24,8 @@ export function RideServices() {
                 <img
                   src={service.image}
                   alt={service.alt}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover"
                 />
               </div>
