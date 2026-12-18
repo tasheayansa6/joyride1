@@ -1,0 +1,260 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary-green: #176b45;
+  --color-secondary-green: #20b77a;
+  --color-dark-charcoal: #171c19;
+  --color-light-background: #f7f9f6;
+  --color-soft-green: #e4f5eb;
+  --color-accent-lime: #c8e66b;
+  --color-muted-text: #777f78;
+  --color-primary-90: #a4f4c3;
+  --color-primary-95: #c0ffd6;
+  --color-secondary-30: #005233;
+  --color-neutral-40: #5a605c;
+  --color-neutral-90: #dfe4de;
+  --color-neutral-95: #edf2ed;
+
+  --color-light-primary: #176b45;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #e4f5eb;
+  --color-light-on-primary-container: #002111;
+  --color-light-secondary: #000000;
+  --color-light-on-secondary: #ffffff;
+  --color-light-tertiary: #c8e66b;
+  --color-light-on-tertiary: #171c19;
+  --color-light-surface: #ffffff;
+  --color-light-surface-container-low: #f7f9f6;
+  --color-light-surface-container: #edf2ed;
+  --color-light-surface-container-high: #e4f5eb;
+  --color-light-on-surface: #171c19;
+  --color-light-on-surface-variant: #5a605c;
+  --color-light-outline: #737874;
+  --color-light-outline-variant: #dfe4de;
+
+  --color-dark-primary: #20b77a;
+  --color-dark-on-primary: #002112;
+  --color-dark-primary-container: #005232;
+  --color-dark-on-primary-container: #c0ffd6;
+  --color-dark-secondary: #ffffff;
+  --color-dark-on-secondary: #000000;
+  --color-dark-tertiary: #c8e66b;
+  --color-dark-on-tertiary: #171c19;
+  --color-dark-surface: #000000;
+  --color-dark-surface-container-low: #171c19;
+  --color-dark-surface-container: #2c322e;
+  --color-dark-surface-container-high: #434844;
+  --color-dark-on-surface: #ffffff;
+  --color-dark-on-surface-variant: #c3c8c3;
+  --color-dark-outline: #8d928d;
+  --color-dark-outline-variant: #434844;
+
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-headline: 'Plus Jakarta Sans', sans-serif;
+  --font-title: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'Source Code Pro', monospace;
+
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 58px;
+  --text-display-lg--letter-spacing: -1.2px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.6px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.7px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.4px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: -0.3px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: -0.2px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.1px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-sm: 13px;
+  --text-mono-sm--line-height: 18px;
+  --text-mono-sm--letter-spacing: 0.5px;
+  --text-mono-sm--font-weight: 600;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-md: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --default-transition-duration: 150ms;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  @media (min-width: 640px) {
+    html {
+      scroll-padding-top: 8rem;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-width: 0;
+    width: 100%;
+    overflow-x: clip;
+    font-family: var(--font-body);
+    background: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  #root {
+    width: 100%;
+    min-width: 0;
+    min-height: 100svh;
+    overflow-x: clip;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 1em;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    vertical-align: middle;
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: fade-up 0.7s var(--ease-surface-enter) both;
+  }
+
+  .animate-float {
+    animation: float 5s ease-in-out infinite;
+  }
+
+  .animate-float-delayed {
+    animation: float 5.5s ease-in-out 0.6s infinite;
+  }
+
+  .animate-phone-rise {
+    animation: phone-rise 0.9s var(--ease-surface-enter) both;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes phone-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-float,
+  .animate-float-delayed,
+  .animate-phone-rise {
+    animation: none;
+  }
+}
